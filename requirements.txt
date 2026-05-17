@@ -1,0 +1,22 @@
+# Core ML stack used by the V5 multimodal model and audit scripts.
+# Versions match what the project was trained and evaluated on
+# (Colab + local M1, May 2026).
+
+torch>=2.2,<2.6
+numpy>=1.24,<2.1
+pandas>=2.1,<2.3
+scikit-learn>=1.4,<1.6
+scipy>=1.11,<1.15
+pyarrow>=14.0,<18.0
+lightgbm>=4.1,<4.6
+
+# Notes pipeline (ClinicalBERT embeddings are precomputed offline;
+# transformers + torch are only needed if you regenerate them).
+transformers>=4.40,<4.46  # optional — only for re-extracting note embeddings
+
+# Notebook execution
+jupyter>=1.0
+ipykernel>=6.25
+
+# Plotting (used by the PR-curve sanity plot in the FIrst run notebook)
+matplotlib>=3.7,<3.10

@@ -1,0 +1,77 @@
+# =============================================================================
+# MIMIC-IV derived data — NEVER commit. PhysioNet Credentialed Health Data
+# Use Agreement forbids redistribution of data or data-derived artefacts.
+# =============================================================================
+
+# Feature matrices
+*.parquet
+
+# Label CSVs, cohort tables, raw extracts, predictions
+y_*.csv
+y_*_*.csv
+X_*.csv
+*_label_qc.csv
+*_features.csv
+*_raw.csv
+*cohort*.csv
+*predictions*.csv
+
+# Source data trees
+RAW/
+aligned/
+Labels/
+New extract/
+New mortality/
+
+# Precomputed embeddings and temporal tensors
+*.npy
+*.npz
+
+# Trained model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# =============================================================================
+# Python / dev artefacts
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.local
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local outputs / scratch
+outputs/
+runs/
+wandb/
+mlruns/
+checkpoints/
+*.log
